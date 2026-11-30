@@ -1,1 +1,1 @@
-Proofs of Erdős problems. Each proof has been carefully checked for correctness with the help of AI. Some have also been formalized and machine-checked in Lean, and formalization of the rest is in progress.
+Proofs of Erdős problems. Every proof has been fully formalized and machine-checked in Lean; the Lean code is in each problem's `lean` folder.
